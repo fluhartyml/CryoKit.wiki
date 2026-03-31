@@ -120,6 +120,58 @@ for option in SleepTimerOption.allCases {
 }
 ```
 
+## Shared Views
+
+CryoKit includes ready-made SwiftUI views that work across iOS and tvOS. Pass your app's tint colors — CryoKit handles layout, logic, and state. Add a new station or button to CryoKit, and every app gets it on next build.
+
+### CryoTransportControls
+
+Full transport bar with play/pause, skip, stop, shuffle, and repeat buttons.
+
+```swift
+import CryoKit
+
+CryoTransportControls(
+    player: playerManager,
+    tint: .blue,       // primary text/icon color
+    accent: .cyan,     // secondary highlight
+    dark: .black,      // button background
+    border: .gray,     // button border
+    glow: .blue        // active glow effect
+)
+```
+
+### CryoStationPicker
+
+Complete station navigation — categories, Billboard decades, ASMR, and My Music library browser (playlists, albums, artists).
+
+```swift
+import CryoKit
+
+CryoStationPicker(
+    player: playerManager,
+    tint: .blue,
+    accent: .cyan,
+    border: .gray
+)
+```
+
+### CryoSleepTimerPicker
+
+Sleep timer button row with Off, 30m, 1h, 2h, 4h options.
+
+```swift
+import CryoKit
+
+CryoSleepTimerPicker(
+    player: playerManager,
+    tint: .blue,
+    accent: .cyan,
+    dark: .black,
+    border: .gray
+)
+```
+
 ## Compliance & Attribution
 
 ### WeatherKit — Required Apple Weather Attribution
