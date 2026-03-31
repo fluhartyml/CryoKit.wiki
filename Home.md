@@ -120,6 +120,33 @@ for option in SleepTimerOption.allCases {
 }
 ```
 
+## Compliance & Attribution
+
+### WeatherKit — Required Apple Weather Attribution
+
+Apps using `CryoWeatherManager` (or any WeatherKit data) **must** display a visible attribution to Apple Weather. This is an Apple requirement — failure to comply can result in App Store rejection.
+
+**What you need:**
+- Display **" Weather"** (with Apple logo) or **"Apple Weather"** as the data source
+- The attribution must be visible wherever weather data appears in your UI
+- Link to [Apple Weather](https://weather.apple.com) when the attribution is tapped
+
+**SwiftUI example:**
+
+```swift
+Link(destination: URL(string: "https://weather.apple.com")!) {
+    Label("Apple Weather", systemImage: "apple.logo")
+        .font(.caption2)
+        .foregroundStyle(.secondary)
+}
+```
+
+**Why this exists:** Apple acquired Dark Sky in 2020 and folded its technology into WeatherKit. The mandatory attribution effectively turns every app displaying weather data into a distribution point for the Apple Weather brand — leveraging third-party developers as word-of-mouth advertising at zero cost to Apple.
+
+### MusicKit — Apple Music Entitlement
+
+Apps using `MusicPlaybackManager` require the MusicKit entitlement enabled on [developer.apple.com](https://developer.apple.com) under App Services (not in Xcode capabilities). Full playback requires the user to have an Apple Music subscription; catalog search and 30-second previews work without one.
+
 ## Installation
 
 ### Swift Package Manager
