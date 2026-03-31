@@ -141,11 +141,21 @@ Link(destination: URL(string: "https://weather.apple.com")!) {
 }
 ```
 
-**Why this exists:** Apple [acquired Dark Sky](https://techcrunch.com/2022/09/13/as-apples-weatherkit-launches-dark-sky-for-ios-to-wind-down-operations-by-year-end/) on March 31, 2020 and folded its technology into WeatherKit. The [Dark Sky API was shut down](https://appleinsider.com/inside/dark-sky) on March 31, 2023, forcing developers to migrate. Apple's [official documentation](https://developer.apple.com/weatherkit/data-source-attribution/) requires the Apple Weather trademark to be clearly displayed wherever weather data appears. In practice, this means every app using WeatherKit becomes a distribution point for the Apple Weather brand across the App Store.
+**Why this exists:** Apple acquired Dark Sky on March 31, 2020 and folded its technology into WeatherKit. [^1] The Dark Sky API was shut down on March 31, 2023, forcing developers to migrate to WeatherKit or third-party alternatives. [^2] Apple's official documentation requires the Apple Weather trademark to be clearly displayed wherever weather data appears. [^3] Developers have reported App Store rejections for missing or improperly placed attribution. [^4] In practice, this means every app using WeatherKit becomes a distribution point for the Apple Weather brand across the App Store.
+
+In February 2026, the original Dark Sky co-founders left Apple and launched Acme Weather, building their own independent forecast stack rather than using WeatherKit. [^5]
 
 ### MusicKit — Apple Music Entitlement
 
 Apps using `MusicPlaybackManager` require the MusicKit entitlement enabled on [developer.apple.com](https://developer.apple.com) under App Services (not in Xcode capabilities). Full playback requires the user to have an Apple Music subscription; catalog search and 30-second previews work without one.
+
+### Footnotes
+
+[^1]: [As Apple's WeatherKit launches, Dark Sky for iOS to wind down operations by year-end — TechCrunch (2022)](https://techcrunch.com/2022/09/13/as-apples-weatherkit-launches-dark-sky-for-ios-to-wind-down-operations-by-year-end/)
+[^2]: [Dark Sky — Acquisition, API, Apple Weather — AppleInsider](https://appleinsider.com/inside/dark-sky)
+[^3]: [WeatherKit Data Source Attribution — Apple Developer](https://developer.apple.com/weatherkit/data-source-attribution/)
+[^4]: [Proper WeatherKit Attribution? — Apple Developer Forums](https://developer.apple.com/forums/thread/727294)
+[^5]: [The Dark Sky Team Left Apple to Build What Apple Couldn't: Acme Weather — Tech Between the Lines (2026)](https://www.techbetweenthelines.com/the-dark-sky-team-left-apple-to-build-what-apple-couldnt-acme-weather/)
 
 ## Installation
 
