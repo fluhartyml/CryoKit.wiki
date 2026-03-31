@@ -141,7 +141,7 @@ Link(destination: URL(string: "https://weather.apple.com")!) {
 }
 ```
 
-**Why this exists:** Apple acquired Dark Sky in 2020 and folded its technology into WeatherKit. The mandatory attribution effectively turns every app displaying weather data into a distribution point for the Apple Weather brand — leveraging third-party developers as word-of-mouth advertising at zero cost to Apple.
+**Why this exists:** Apple [acquired Dark Sky](https://techcrunch.com/2022/09/13/as-apples-weatherkit-launches-dark-sky-for-ios-to-wind-down-operations-by-year-end/) on March 31, 2020 and folded its technology into WeatherKit. The [Dark Sky API was shut down](https://appleinsider.com/inside/dark-sky) on March 31, 2023, forcing developers to migrate. Apple's [official documentation](https://developer.apple.com/weatherkit/data-source-attribution/) requires the Apple Weather trademark to be clearly displayed wherever weather data appears. In practice, this means every app using WeatherKit becomes a distribution point for the Apple Weather brand across the App Store.
 
 ### MusicKit — Apple Music Entitlement
 
