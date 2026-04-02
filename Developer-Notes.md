@@ -13,22 +13,11 @@ Claude may, however, add to it with express written consent from human.
 
 ---
 
-## tvOS Font Override
+## No Aesthetic Control
 
-CryoStationPicker accepts a `fontSize` parameter (default 18pt) that scales all text proportionally.
-tvOS apps should pass a larger value (e.g. 28) for TV-distance readability:
-
-```swift
-CryoStationPicker(
-    player: playerManager,
-    tint: tint,
-    accent: accentTint,
-    border: tint.opacity(0.3),
-    fontSize: 28
-)
-```
-
-All font sizes in the picker scale relative to this base value. The system focus highlight adapts naturally — no `.scaleEffect()` needed.
+CryoKit views contain NO font modifiers. Apps control their own fonts, sizes, and text styles.
+CryoKit views accept `tint`, `accent`, and `border` color parameters — the app provides these.
+All other presentation (fonts, spacing, button styles) is the consuming app's responsibility.
 
 ---
 
