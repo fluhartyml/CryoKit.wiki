@@ -15,10 +15,20 @@ Claude may, however, add to it with express written consent from human.
 
 ## tvOS Font Override
 
-CryoKit's CryoStationPicker uses iPhone/iPad-sized fonts (14-18pt).
-tvOS requires larger fonts to be readable on a TV screen.
-Do NOT modify CryoKit to fix this. Instead, apply `.scaleEffect()` on the CryoStationPicker from the tvOS app side.
-Current scale: 1.8x (in SettingsView.swift of Tally Matrix Clock).
+CryoStationPicker accepts a `fontSize` parameter (default 18pt) that scales all text proportionally.
+tvOS apps should pass a larger value (e.g. 28) for TV-distance readability:
+
+```swift
+CryoStationPicker(
+    player: playerManager,
+    tint: tint,
+    accent: accentTint,
+    border: tint.opacity(0.3),
+    fontSize: 28
+)
+```
+
+All font sizes in the picker scale relative to this base value. The system focus highlight adapts naturally — no `.scaleEffect()` needed.
 
 ---
 
@@ -31,7 +41,7 @@ Current scale: 1.8x (in SettingsView.swift of Tally Matrix Clock).
 
 ### Views
 
-- **CryoStationPicker** — SwiftUI view for browsing and selecting music stations (categories, decades, genres).
+- **CryoStationPicker** — SwiftUI view for browsing and selecting music stations (categories, decades, genres). Accepts `fontSize` parameter for platform-specific scaling (default 18pt).
 - **CryoTransportControls** — SwiftUI view providing play/pause/skip/stop transport buttons.
 - **CryoSleepTimerPicker** — SwiftUI view for selecting a sleep timer duration.
 
