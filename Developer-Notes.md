@@ -32,9 +32,9 @@ This principle applies to CryoKit and all future shared packages.
 
 ### Views
 
-- **CryoStationPicker** — SwiftUI view for browsing and selecting music stations (categories, decades, genres). Accepts `fontSize` parameter for platform-specific scaling (default 18pt).
-- **CryoTransportControls** — SwiftUI view providing play/pause/skip/stop transport buttons.
-- **CryoSleepTimerPicker** — SwiftUI view for selecting a sleep timer duration.
+Views have been removed from CryoKit. Apps own their own views.
+Former CryoKit views (CryoStationPicker, CryoTransportControls, CryoSleepTimerPicker)
+should be copied into each consuming app and styled locally.
 
 ### Enums
 
