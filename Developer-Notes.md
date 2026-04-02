@@ -13,11 +13,13 @@ Claude may, however, add to it with express written consent from human.
 
 ---
 
-## No Aesthetic Control
+## Data Layer Only
 
-CryoKit views contain NO font modifiers. Apps control their own fonts, sizes, and text styles.
-CryoKit views accept `tint`, `accent`, and `border` color parameters — the app provides these.
-All other presentation (fonts, spacing, button styles) is the consuming app's responsibility.
+CryoKit is a data and information relay. It provides playback, station catalog, library access, and weather data. It must NEVER contain font modifiers, text styles, or presentation logic. All aesthetic decisions belong to the consuming app (CryoTunes, Tally Matrix, etc.).
+
+CryoKit views accept `tint`, `accent`, and `border` color parameters — the app provides these for foreground color use. All other presentation (fonts, sizes, button styles, spacing) is the consuming app's responsibility.
+
+This principle applies to CryoKit and all future shared packages.
 
 ---
 
